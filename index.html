@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Krishna 💙</title>
+    <!-- Cinematic & Handwritten Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500&family=Sacramento&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Initial Black Out Transition -->
+    <div id="black-out"></div>
+
+    <!-- Background Layers -->
+    <div id="terrace-bg">
+        <div class="vignette"></div>
+    </div>
+    
+    <!-- Separate Canvases for Stars and Fireworks -->
+    <canvas id="starfield"></canvas>
+    <canvas id="fireworks-canvas"></canvas>
+
+    <div class="content-wrapper">
+        <!-- Cinematic Intro Message -->
+        <section class="intro-cinematic">
+            <h1 class="script-text fade-in">Happy Birthday Krishna 💙</h1>
+            <div class="subtitle-lines">
+                <p class="subtitle-line">I wanted to prepare something special for you tonight...</p>
+                <p class="subtitle-line">A private rooftop date, just for us.</p>
+                <p class="subtitle-line">Under the stars, where everything is calm and beautiful.</p>
+                <p class="subtitle-line">Exactly like you.</p>
+            </div>
+            
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <span>Scroll Into Our Night</span>
+            </div>
+        </section>
+
+        <!-- My Girl Highlighted Photo & Photostrip Section -->
+        <section class="my-girl-section reveal">
+            <h2 class="script-text">My Girl</h2>
+            <div class="my-girl-layout">
+                <div class="terrace-frame">
+                    <img src="memory3.jpg" alt="Krishna - The focus of my night">
+                    <div class="frame-glow"></div>
+                </div>
+                <!-- Cute Photostrips -->
+                <div class="photostrips-group">
+                    <div class="photostrip strip-left">
+                        <img src="strip1.png" alt="Memory Strip 1">
+                    </div>
+                    <div class="photostrip strip-right">
+                        <img src="strip2.png" alt="Memory Strip 2">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Emotional Letter Section (Handwritten Animation) -->
+        <section class="letter-section reveal">
+            <div class="letter-card">
+                <h2 class="script-text">A Little Note for You</h2>
+                <div id="handwritten-letter" class="handwritten-text"></div>
+                
+                <!-- Animated Hug Element -->
+                <div class="hugging-me-wrapper">
+                    <div class="hugging-me">
+                        <div class="arm left-arm"></div>
+                        <div class="head">
+                            <img src="me_v2.jpg" alt="Prashmit's Face">
+                        </div>
+                        <div class="arm right-arm"></div>
+                    </div>
+                    <p class="hug-text">Sending you a big virtual hug! 🤗</p>
+                </div>
+
+                <p class="signature">Yours beautifully,</p>
+                <p class="signature">Prashmit</p>
+                <div class="letter-link-container">
+                    <a href="https://openwhenletters.app/c/08dbeaf8-2b88-42af-8979-628180500057/v/26fb0f56321aff9e0238476cb4aaf898a8c24f066a5e79e0b30ad1478fca5a13" target="_blank" class="terrace-btn pulse">
+                        Open Your Full Letter ✨
+                    </a>
+                </div>
+            </div>
+
+            <!-- Cute Row of Swaying Tulips -->
+            <div class="tulips-row">
+                <div class="tulip tulip-pink"><svg viewBox="0 0 50 100"><path d="M25 100 Q25 80 25 60" fill="none" stroke="#2d5a27" stroke-width="3"/><path d="M25 60 Q10 40 25 20 Q40 40 25 60" fill="#ffafbd"/><circle cx="21" cy="35" r="2" fill="#ff8a9a"/><circle cx="29" cy="35" r="2" fill="#ff8a9a"/></svg></div>
+                <div class="tulip tulip-yellow"><svg viewBox="0 0 50 100"><path d="M25 100 Q25 80 25 60" fill="none" stroke="#2d5a27" stroke-width="3"/><path d="M25 60 Q10 40 25 20 Q40 40 25 60" fill="#ffce54"/><circle cx="21" cy="35" r="2" fill="#e5b847"/><circle cx="29" cy="35" r="2" fill="#e5b847"/></svg></div>
+                <div class="tulip tulip-pink"><svg viewBox="0 0 50 100"><path d="M25 100 Q25 80 25 60" fill="none" stroke="#2d5a27" stroke-width="3"/><path d="M25 60 Q10 40 25 20 Q40 40 25 60" fill="#ffafbd"/></svg></div>
+                <div class="tulip tulip-yellow"><svg viewBox="0 0 50 100"><path d="M25 100 Q25 80 25 60" fill="none" stroke="#2d5a27" stroke-width="3"/><path d="M25 60 Q10 40 25 20 Q40 40 25 60" fill="#ffce54"/></svg></div>
+                <div class="tulip tulip-pink"><svg viewBox="0 0 50 100"><path d="M25 100 Q25 80 25 60" fill="none" stroke="#2d5a27" stroke-width="3"/><path d="M25 60 Q10 40 25 20 Q40 40 25 60" fill="#ffafbd"/></svg></div>
+                <div class="tulip tulip-yellow"><svg viewBox="0 0 50 100"><path d="M25 100 Q25 80 25 60" fill="none" stroke="#2d5a27" stroke-width="3"/><path d="M25 60 Q10 40 25 20 Q40 40 25 60" fill="#ffce54"/></svg></div>
+            </div>
+        </section>
+
+        <!-- Love Coupons Section -->
+        <section class="coupons-section reveal">
+            <h2 class="script-text">Personal Surprises for You</h2>
+            <p class="section-desc">Because you deserve to be treated every day.</p>
+            <div class="coupon-container">
+                <div class="coupon-card">
+                    <div class="coupon-inner">
+                        <div class="coupon-front">Unlimited Hugs 🫂</div>
+                        <div class="coupon-back">Redeemed! ❤️</div>
+                    </div>
+                </div>
+                <div class="coupon-card">
+                    <div class="coupon-inner">
+                        <div class="coupon-front">Romantic Dinner 🍷</div>
+                        <div class="coupon-back">Valid for Life! ✨</div>
+                    </div>
+                </div>
+                <div class="coupon-card">
+                    <div class="coupon-inner">
+                        <div class="coupon-front">One "Yes" to Anything 🎫</div>
+                        <div class="coupon-back">Use Wisely! 🤫</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Message -->
+        <section class="final-message reveal">
+            <p class="ending-line">I wish I was there with you tonight…</p>
+        </section>
+
+        <footer>
+            <p>Made with 💙 by Prashmit</p>
+        </footer>
+    </div>
+
+    <!-- Floating Balloons Layer -->
+    <div id="balloon-container"></div>
+
+    <script src="main.js"></script>
+</body>
+</html>
